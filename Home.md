@@ -1,4 +1,5 @@
 Welcome to the javaLearning wiki!
+
 What is an Object? 
 
 An object represents an entity in the real world such as a person, thing, or concept. In computer science, an object is a location in memory having a value and possibly referenced by an identifier. An object can be a variable, a data structure, or a function. In the class-based object-oriented programming paradigm, "object" refers to a particular instance of a class where the object can be a combination of variables, functions, and data structure.
