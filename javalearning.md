@@ -58,6 +58,7 @@ There are basically two rules defined for the constructor.
 Constructor name must be same as its class name
 
 Constructor must have no explicit return type
+
 **Types of java constructors**
 
 There are two types of constructors:
@@ -67,10 +68,44 @@ There are two types of constructors:
 Default constructor provides the default values to the object like 0, null etc. depending on the type.
 
 * Parameterized constructor
+
  constructor that have parameters is known as parameterized constructor.
 
+The example of default and parameterized constructor is as follows:
 
 
+
+
+public class Constructor {
+    int x,y;
+
+    Constructor(){
+        
+    }
+    Constructor(int a,int b){
+        x=a;
+        y=b;
+        
+    }
+    void output(){
+        
+    System.out.println("value of x:"+x );
+        System.out.println("value of y:"+y);
+    }
+     
+    public static void main(String[] args) {
+        
+        Constructor  obj1 =new Constructor();
+        Constructor obj2= new Constructor (10,20);
+        obj2.output();
+       
+        
+    }
+    
+}
+value of x:10
+
+value of y:20
 
 
 
