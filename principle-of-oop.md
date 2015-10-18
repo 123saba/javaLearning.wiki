@@ -350,3 +350,52 @@ System.out.println(obj.a);
 }
 
 }
+
+
+Abstract classes in java:
+
+ An abstract class is a class that is declared abstract—it may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
+
+use of abstract through code:
+
+abstract class methods{
+
+public void add(int a, int b){
+
+}
+
+public void mult(int x, int y){
+
+}
+
+void sub(){
+
+}
+
+}
+
+public class UseMethod extends methods{
+
+public void add(int a, int b){
+
+System.out.println("add:"+(a+b));
+
+}
+
+public void mult(int x, int y){
+
+System.out.println("mult:"+(x*y));
+
+}
+
+public static void main(String arg[]){
+
+UseMethod obj= new UseMethod();
+
+obj.add(10,20);
+
+obj.mult(2,5);
+
+}
+
+}
